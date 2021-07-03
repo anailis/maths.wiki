@@ -19,3 +19,9 @@ Returns the shape of the matrix in a tuple (rows, cols).
 
 `Matrix::contains();`
 Returns the matrix as std::vector<std::vector<double>>.
+
+`Matrix::rowCount();`
+Returns the number of rows the matrix has.
+
+`Matrix:columnCount();`
+Returns the number of columns the matrix has. 
