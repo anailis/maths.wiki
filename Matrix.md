@@ -1,0 +1,21 @@
+## Construct Matrices
+
+`Matrix mat;`
+Creates a matrix of dimension (1 x 1) and value 0.
+
+`Matrix mat(int rows, int cols);`
+Creates a zero matrix of dimension (rows x cols).
+
+`Matrix mat(std::vector<std::vector<double>> data);`
+Creates a matrix and initializes each element with the provided value. 
+
+## Get Info on a Matrix
+
+`Matrix::print();`
+Print the matrix.
+
+`Matrix::shape();`
+Returns the shape of the matrix in a tuple (rows, cols).
+
+`Matrix::contains();`
+Returns the matrix as std::vector<std::vector<double>>.
