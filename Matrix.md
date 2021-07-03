@@ -23,5 +23,13 @@ Returns the matrix as std::vector<std::vector<double>>.
 `Matrix::rowCount();`
 Returns the number of rows the matrix has.
 
-`Matrix:columnCount();`
+`Matrix::columnCount();`
 Returns the number of columns the matrix has. 
+
+## Basic Arithmetic 
+
+`Matrix::multiply(double value);`
+Multiplies the matrix by the scalar value.
+
+`Matrix::multiply(std::vector<double> vec);`
+Multiplies the matrix by the column vector vec: matrix * vec.
