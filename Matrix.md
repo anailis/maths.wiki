@@ -9,6 +9,9 @@ Creates a zero matrix of dimension (rows x cols).
 `Matrix mat(std::vector<std::vector<double>> data);`
 Creates a matrix and initializes each element with the provided value. 
 
+`Matrix::reassign(std::vector<std::vector<double>> data);`
+Overwrite the contents of a matrix. 
+
 ## Get Info on a Matrix
 
 `Matrix::print();`
