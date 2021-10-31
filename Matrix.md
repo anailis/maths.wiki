@@ -37,6 +37,9 @@ Returns the number of columns the matrix has.
 `Matrix::vectorType()`
 Returns the vector type ("COLUMN" or "ROW"), if the object is a vector, otherwise returns "NONE". Scalars are "COLUMN" vectors by default. 
 
+`Matrix::getElement(int row, int column)`
+Get element at the position (row, column). 
+
 ## Basic Arithmetic 
 
 `Matrix::multiply(double value);`
