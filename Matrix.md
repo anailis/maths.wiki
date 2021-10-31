@@ -1,3 +1,5 @@
+Matrices are vectors of column vectors. 
+
 ## Construct Matrices
 
 `Matrix mat;`
@@ -7,10 +9,13 @@ Creates a matrix of dimension (1 x 1) and value 0.
 Creates a zero matrix of dimension (rows x cols).
 
 `Matrix mat(std::vector<std::vector<double>> data);`
-Creates a matrix and initializes each element with the provided value. 
+Creates a matrix and initializes each element with the provided value, e.g. {{row1}, {row2}}
 
 `Matrix::reassign(std::vector<std::vector<double>> data);`
 Overwrite the contents of a matrix. 
+
+`Matrix::tranpose()`
+Transposes the matrix in-place. 
 
 ## Get Info on a Matrix
 
