@@ -29,6 +29,9 @@ Returns the number of rows the matrix has.
 `Matrix::columnCount();`
 Returns the number of columns the matrix has. 
 
+`Matrix::vectorType()`
+Returns the vector type ("COLUMN" or "ROW"), if the object is a vector, otherwise returns "NONE". Scalars are "COLUMN" vectors by default. 
+
 ## Basic Arithmetic 
 
 `Matrix::multiply(double value);`
