@@ -42,8 +42,17 @@ Get element at the position (row, column).
 
 ## Basic Arithmetic 
 
+`Matrix::dotProduct(std::vector<double> vec);`
+If Matrix is a vector, calculates the dot product. 
+
 `Matrix::multiply(double value);`
 Multiplies the matrix by the scalar value.
 
 `Matrix::multiply(std::vector<double> vec);`
 Multiplies the matrix by the column vector vec: matrix * vec.
+
+`Matrix + Matrix;`
+Sums two matrices. 
+
+`Matrix - Matrix;`
+Subtracts two matrices. 
